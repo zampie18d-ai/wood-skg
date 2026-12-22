@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://zampie18d-ai.github.io/wood-skg/sitemap.xml
